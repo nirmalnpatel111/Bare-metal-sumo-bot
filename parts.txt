@@ -1,0 +1,12 @@
+Parts List for Project:
+
+1. STM32 NUCLEO-F446RE Development Board
+2. Sharp GP2Y0A21YK0F Analog Distance Sensor (x2)
+3. TCRT5000 Infrared Reflective Sensor (Line Detection) (x4)
+4. L298N Dual H-Bridge Motor Driver Module
+5. TT DC Geared Motor with Wheel ("TT Motor") (x2)
+6. Toggle Switch
+7. AAA Battery (x8)
+8. LM2596 Buck Converter Module
+9. Wires
+10. 3D Printed Exterior
